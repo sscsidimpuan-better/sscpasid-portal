@@ -10,7 +10,7 @@ window.KONFIG_WEB = {
   ],
 
   // Tampil di bawah halaman login. Samakan dengan angka ?v= di index.html setiap kali file diperbarui.
-  VERSI_WEB: '2026.12.14-2',
+  VERSI_WEB: '2026.12.14-4',
 
   // Batas tunggu satu permintaan ke server (milidetik). Setelah itu dianggap gagal dan dicoba ulang.
   BATAS_TUNGGU_MS: 60000

@@ -15,12 +15,14 @@ Yang didapat dibanding link `script.google.com/.../exec`:
 
 | File | Fungsi |
 |---|---|
-| `index.html` | Kerangka halaman (sama dengan index.html di Apps Script) |
+| `index.html` | Kerangka halaman (index.html Apps Script, ditambah logo, ikon, dan pemanggilan file di bawah) |
+| `logo-ssc.png` | Figur manusia logo SSC, tampil di kotak login dan bilah atas |
 | `style.css` | Gaya tampilan (isi style.html) |
 | `script.js` | Logika halaman (isi script.html, tidak diubah) |
 | `api.js` | Penghubung ke server Apps Script, pengganti `google.script.run` |
+| `navigasi.js` | Tombol Back HP ditangani di dalam portal (menutup pop-up, kembali ke menu), tidak keluar ke layar kosong |
 | `config.js` | Alamat server dan nomor versi, **satu-satunya file yang perlu diubah** |
-| `manifest.webmanifest`, `*.png` | Ikon dan nama saat portal ditambahkan ke layar utama HP |
+| `manifest.webmanifest`, `*.png` | Ikon portal (figur manusia logo SSC) di tab browser dan saat portal ditambahkan ke layar utama HP |
 
 `code.gs` **tidak** ikut diunggah ke GitHub; file itu tetap di Apps Script.
 

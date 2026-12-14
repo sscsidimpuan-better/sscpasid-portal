@@ -10,9 +10,9 @@
     <meta property="og:type" content="website">
     <meta property="og:title" content="Portal Siswa SSC Padangsidimpuan">
     <meta property="og:description" content="Jadwal KBM, ujian CBT, dan hasil ujian siswa SSC Padangsidimpuan.">
-    <link rel="icon" type="image/png" sizes="48x48" href="favicon.png">
-    <link rel="apple-touch-icon" href="apple-touch-icon.png">
-    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" type="image/png" sizes="48x48" href="favicon.png?v=2026.12.14-4">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2026.12.14-4">
+    <link rel="manifest" href="manifest.webmanifest?v=2026.12.14-4">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
     <!-- MathJax untuk rendering rumus matematika. Dimuat dengan defer supaya tidak menahan tampilnya halaman login. -->
@@ -28,13 +28,14 @@
     </script>
     <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
-    <link rel="stylesheet" href="style.css?v=2026.12.14-2">
+    <link rel="stylesheet" href="style.css?v=2026.12.14-4">
 </head>
 <body class="d-flex flex-column min-vh-100">
 
     <div id="login-screen" class="d-flex align-items-center justify-content-center min-vh-100">
         <div class="card p-4 shadow-lg border-0 bg-white" style="width: 100%; max-width: 420px; border-radius: 16px;">
             <div class="text-center mb-4">
+              <img src="logo-ssc.png?v=2026.12.14-4" alt="Logo SSC" width="60" height="88" class="d-block mx-auto mb-3" style="height: 88px; width: auto;">
               <h3 class="fw-bold mb-1" style="color: var(--dark-green);">Portal Siswa</h3>
               <h3 class="fw-bold mb-1" style="color: var(--dark-green);">SSC Padangsidimpuan</h3>
               <p class="text-muted small mb-0">Tahun 2026-2027</p>
@@ -69,7 +70,7 @@
         <nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top">
             <div class="container-fluid px-4">
                 <a class="navbar-brand d-flex align-items-center" href="#">
-                    <i class="bi bi-laptop fs-3 me-3 text-white"></i>
+                    <img src="logo-ssc.png?v=2026.12.14-4" alt="" width="26" height="38" class="me-3" style="height: 38px; width: auto;">
                     <div class="d-flex flex-column">
                         <span class="fw-bold fs-6 lh-1">Portal Siswa</span>
                         <span class="small fw-light lh-1 mt-1" style="color: var(--beige);">SSC Padangsidimpuan</span>
@@ -490,9 +491,10 @@
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    <!-- Urutan penting: pengaturan -> penghubung ke server Apps Script -> logika halaman -->
-    <script src="config.js?v=2026.12.14-2"></script>
-    <script src="api.js?v=2026.12.14-2"></script>
-    <script src="script.js?v=2026.12.14-2"></script>
+    <!-- Urutan penting: pengaturan -> penghubung ke server Apps Script -> logika halaman -> tombol Back HP -->
+    <script src="config.js?v=2026.12.14-4"></script>
+    <script src="api.js?v=2026.12.14-4"></script>
+    <script src="script.js?v=2026.12.14-4"></script>
+    <script src="navigasi.js?v=2026.12.14-4"></script>
 </body>
 </html>
